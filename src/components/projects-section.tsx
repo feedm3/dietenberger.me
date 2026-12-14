@@ -1,6 +1,5 @@
 import Link from 'next/link';
-import type { Activity } from 'react-activity-calendar';
-import { GithubCalendar } from '@/components/github-calendar';
+import { type Activity, GithubCalendar } from '@/components/github-calendar';
 import { ProjectCard, type ProjectCardProps } from '@/components/project-card';
 import { Section } from '@/components/section';
 import { Card, CardContent } from '@/components/ui/card';
