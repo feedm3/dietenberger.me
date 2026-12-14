@@ -1,7 +1,9 @@
 'use client';
 
-import type { Activity } from 'react-activity-calendar';
+import type { ComponentProps } from 'react';
 import { ActivityCalendar } from 'react-activity-calendar';
+
+export type Activity = ComponentProps<typeof ActivityCalendar>['data'][number];
 
 interface GithubCalendarProps {
   data: Activity[];
