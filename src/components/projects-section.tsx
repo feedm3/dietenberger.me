@@ -6,6 +6,22 @@ import { Card, CardContent } from '@/components/ui/card';
 
 const projects: ProjectCardProps[] = [
   {
+    title: 'Isometric Kißlegg',
+    description:
+      'An interactive isometric map of Kißlegg im Allgäu and its surrounding villages. Built from real-world geodata, with detailed buildings, animated traffic, wildlife, and everyday life to discover.',
+    tech: [
+      'Python',
+      'NumPy',
+      'Shapely',
+      'TypeScript',
+      'Leaflet',
+      'Canvas 2D',
+      'WebGL',
+    ],
+    href: 'https://isometric-kisslegg.dietenberger.me/',
+    start: '2026-12',
+  },
+  {
     title: 'Leutkirch App',
     description:
       'An independent city app for Leutkirch im Allgäu. Local news, events, restaurants, waste schedules, and an AI assistant, plus the community newspaper to read or listen to.',
