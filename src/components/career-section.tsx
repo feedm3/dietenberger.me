@@ -115,7 +115,7 @@ export function CareerSection() {
                   <DateRange
                     start={entry.start}
                     end={entry.end}
-                    className="mt-0.5"
+                    className="mt-0.5 text-foreground/60 dark:text-muted-foreground"
                   />
                 </li>
               ))}

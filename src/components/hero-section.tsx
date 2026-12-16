@@ -51,7 +51,7 @@ export function HeroSection() {
         <h1 className="text-4xl font-semibold tracking-tight text-balance sm:text-5xl md:text-6xl lg:text-7xl">
           Fabian Dietenberger
         </h1>
-        <p className="text-muted-foreground md:text-xl text-pretty">
+        <p className="text-lg font-medium text-balance md:text-xl">
           I build products and shape technical direction.
         </p>
         <p className="max-w-[60ch] text-lg text-foreground/80 text-pretty">

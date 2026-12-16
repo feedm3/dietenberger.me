@@ -11,6 +11,12 @@ export function Footer() {
         aria-label="Footer"
         className="sm:ml-auto flex flex-wrap justify-center gap-4 sm:gap-6 text-base sm:text-sm"
       >
+        <a
+          href="mailto:fabian@dietenberger.me"
+          className="hover:underline underline-offset-4"
+        >
+          Email
+        </a>
         <Link
           href="/impressum"
           className="hover:underline underline-offset-4 focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-ring"
