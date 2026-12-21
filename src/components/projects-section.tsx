@@ -22,24 +22,6 @@ const projects: ProjectCardProps[] = [
     start: '2026-12',
   },
   {
-    title: 'Leutkirch App',
-    description:
-      'An independent city app for Leutkirch im Allgäu. Local news, events, restaurants, waste schedules, and an AI assistant, plus the community newspaper to read or listen to.',
-    tech: [
-      'Next.js',
-      'TypeScript',
-      'Mastra AI',
-      'Neon',
-      'Web Push',
-      'Vercel Workflows',
-      'shadcn/ui',
-      'Tailwind',
-      'Vercel',
-    ],
-    href: 'https://leutkirch.dietenberger.me/',
-    start: '2026-10',
-  },
-  {
     title: 'Aktive Naturschule Allgäu',
     description:
       'A website for a new nature school taking shape in the Allgäu. Introduces the educational approach and founding team, with admissions information, an income-based tuition calculator, and open teaching positions.',
