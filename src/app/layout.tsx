@@ -13,9 +13,9 @@ const geistMono = Geist_Mono({
   subsets: ['latin'],
 });
 
-const siteTitle = 'Fabian Dietenberger - Staff Engineer';
+const siteTitle = 'Fabian Dietenberger - Lead Software Engineer';
 const siteDescription =
-  'Staff Engineer with 10+ years experience. Specialized in React, TypeScript, Node.js, AI-powered applications, and team leadership. Based in Kißlegg, Germany.';
+  'Lead Software Engineer at ZEISS. 10+ years building web platforms. Focused on React, TypeScript, Node.js, AI and technical leadership. Based in Kißlegg, Germany.';
 
 export const metadata: Metadata = {
   metadataBase: new URL('https://www.dietenberger.me'),
@@ -46,11 +46,11 @@ const personJsonLd = {
   name: 'Fabian Dietenberger',
   url: 'https://www.dietenberger.me',
   email: 'mailto:fabian@dietenberger.me',
-  jobTitle: 'Staff Engineer',
+  jobTitle: 'Lead Software Engineer',
   worksFor: {
     '@type': 'Organization',
-    name: 'Satellytes',
-    url: 'https://satellytes.com',
+    name: 'ZEISS',
+    url: 'https://www.zeiss.de/',
   },
   address: {
     '@type': 'PostalAddress',

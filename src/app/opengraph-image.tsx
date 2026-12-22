@@ -2,7 +2,7 @@ import { readFile } from 'node:fs/promises';
 import { join } from 'node:path';
 import { ImageResponse } from 'next/og';
 
-export const alt = 'Fabian Dietenberger - Staff Engineer';
+export const alt = 'Fabian Dietenberger - Lead Software Engineer';
 export const size = {
   width: 1200,
   height: 630,
@@ -41,7 +41,9 @@ export default async function Image() {
         <div style={{ fontSize: 72, letterSpacing: -2 }}>
           Fabian Dietenberger
         </div>
-        <div style={{ fontSize: 40, color: '#a8a29e' }}>Staff Engineer</div>
+        <div style={{ fontSize: 40, color: '#a8a29e' }}>
+          Lead Software Engineer
+        </div>
         <div style={{ fontSize: 28, color: '#a8a29e', marginTop: 24 }}>
           dietenberger.me
         </div>

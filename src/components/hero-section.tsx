@@ -55,11 +55,12 @@ export function HeroSection() {
           I build products and shape technical direction.
         </p>
         <p className="max-w-[60ch] text-lg text-foreground/80 text-pretty">
-          10+ years shipping enterprise web platforms for companies including
-          Audi, BMW and FC Bayern Munich. I stay hands-on in code across
-          frontend, backend, CI/CD and production infrastructure while shaping
-          architecture across teams. Agentic engineering is part of how I work
-          throughout the development lifecycle. Based in{' '}
+          Lead Software Engineer at ZEISS. 10+ years shipping enterprise web
+          platforms for companies including Audi, BMW and FC Bayern Munich. I
+          stay hands-on in code across frontend, backend, CI/CD and production
+          infrastructure while shaping architecture across teams. Agentic
+          engineering is part of how I work throughout the development
+          lifecycle. Based in{' '}
           <Link
             href="https://maps.app.goo.gl/LhDyAWfBpNCYnjqeA"
             target="_blank"
