@@ -17,9 +17,15 @@ interface CareerGroup {
 
 const entries: CareerEntry[] = [
   {
+    title: 'Lead Software Engineer',
+    company: 'ZEISS',
+    start: '2027-01',
+  },
+  {
     title: 'Staff Engineer',
     company: 'Satellytes',
     start: '2022-11',
+    end: '2026-12',
   },
   {
     title: 'Engineering Manager',
